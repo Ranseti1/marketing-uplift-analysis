@@ -1,0 +1,17 @@
+﻿check_id,scope,metric,before,after,rule,status
+A1,"B1__q20 vs B1 (g=0.4,c=0.05)",delta_revenue / delta_cost / delta_profit,0.0000 / 0.0000 / 0.0000,0.0000 / 0.0000 / 0.0000,策略自身比较三项均为 0,PASS
+A2,"B1__q20 vs B1 (g=0.4,c=0.05)",profit_per_1000_difference,-50.0000,0.0000,1000×ΔΠ/q = 0，不得为 −50,PASS
+A3,"B1__q20 vs B1 (g=0.4,c=0.05)",incremental_roi / roi,-1.0000,NaN / NaN,同预算增量成本为 0，不得为 −100%,PASS
+A4,"B1__q20 vs B1 (g=0.4,c=0.05)",marketing_roi_vs_p0,未单列,18.871441,绝对营销 ROI 单独列示（相对 P0）,PASS
+B1,840 行同预算情景,roi / incremental_roi,非零成本 630 行输出数值（含 −100%）,840/840 为 NaN（非零成本 630 行修正）,同预算增量 ROI 缺失,PASS
+B2,840 行同预算情景,profit_per_1000 / profit_per_1000_difference,沿用 1000(gΔR/q−c)，非零成本行有偏差,统一 1000×ΔΠ/q；自身比较为 0,每千封利润差由 ΔΠ 换算,PASS
+B3,840 行同预算情景,delta_profit 不变性,基线值,与快照逐行一致（max diff=0）,主要 delta_profit 保持不变,PASS
+C1,216 行同预算/自比盈亏平衡,breakeven_cost / CI / margin,210 行仍输出成本临界点（示例 0.0000）,全部 NaN，threshold_applicable=False,同预算成本临界点与毛利率临界点不适用,PASS
+C2,216 行同预算/自比盈亏平衡,point_estimate_state / reason,无,区分持平/始终占优/始终处于劣势，并逐行给出 reason,点估计状态与原因字段完备,PASS
+C3,6 行负代数临界点,interpretation / reason,仅写「无盈利区间」,明确标记「非负成本范围内不存在交点」,保留代数临界点但说明非负成本无交点,PASS
+C4,P1 vs P0 (g=0.4),breakeven_cost,0.188489,0.188489,相对 P0 成本临界点保持不变,PASS
+D1,36 行模型投入价值,affordable_fixed_cost_point,无（直接解读负 F*）,"max(0, f_star_total)=0；保留带符号 f_star 与区间",非负可承担固定投入下限为 0,PASS
+D2,7 种 100% 预算策略,equivalent_policy_group,ANALYTIC_RANDOM,EQ02,100% 预算全部退化为 P1 等价组,PASS
+D3,"1,500 行情景表",记录语义,"易误读为 1,500 项独立策略/实验",A/C 场景重复 120 行 + 动作等价组 + 解析随机组,明确跨场景重复、数学等价与恰好同动作,PASS
+D4,375 行盈亏平衡,delta_revenue 不变性,基线值,与快照逐行一致,收入估计未被修改,PASS
+D5,Phase 6 冻结文件,SHA256 × 4,Phase 6.1 快照,完全一致,模型/预测/动作/步骤摘要哈希不变,PASS

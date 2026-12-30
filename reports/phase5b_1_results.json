@@ -1,0 +1,27 @@
+{
+  "phase": "Phase 5B.1 Policy Diagnostics & Fold Ranking Sensitivity (DEV only)",
+  "test_locked": true,
+  "n_disagreement_rows": 25,
+  "n_unique_strategies": 15,
+  "similarity_checks": {
+    "n_strategies": 28,
+    "n_unique_action_vectors": 15,
+    "all_p4_identical": true,
+    "m7a_p4_equals_p5": true,
+    "m4pc_p5_equals_p1": true,
+    "p5_p6_diffs": {
+      "M4-P_A_spend": 0,
+      "M4-P_C_spend": 0,
+      "M5_HGB_spend": 0,
+      "M6-L_A_spend": 0,
+      "M6-T_HGB_spend": 1154,
+      "M7-A_TwoPart": 4,
+      "M7-B_TwoPart": 4,
+      "M7-C_TwoPart": 9
+    },
+    "mathematical_equivalence_note": "M7-A 三动作共用统一正消费均值 ARPPU，argmax_t p_t(x) = argmax_t p_t(x)*ARPPU，因此 P4 与 P5 必然等价（非开发集偶然）"
+  },
+  "benchmarks_verified": true,
+  "auuc_formula": "Uplift(k)=(mean_hi(k)-mean_lo(k))*k; Qini(k)=Uplift(k)-ATE*k; AUUC=mean_{valid k}(Qini(k))/N (random baseline = 0)",
+  "rank_rule": "全局排序：按预测 tau 降序 + 稳定 mergesort，并列值保留开发集原行顺序；折内百分位：每折内 rankdata(method='average')/n_fold 后合并，再按同一稳定规则降序"
+}

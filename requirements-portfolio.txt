@@ -1,0 +1,4 @@
+# Full portfolio build including optional Windows PowerPoint -> PDF conversion.
+# On Linux/macOS the pywin32 line is skipped automatically.
+-r requirements-dev.txt
+pywin32; sys_platform == "win32"

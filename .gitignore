@@ -1,0 +1,37 @@
+# 原始数据与本地数据库（按数据许可不上传；由 load_data.py 下载并校验 MD5）
+data/raw/*
+!data/raw/.gitkeep
+data/processed/hillstrom.db
+data/processed/hillstrom.db-*
+
+# 含实验分组与购买结果的完整索引（本地重建）
+data/processed/split_indices.csv
+data/processed/dev_fold_indices.csv
+
+# 本地大体积逐客户预测与模型文件（重跑 src/ 生成）
+reports/*.parquet
+reports/*.joblib
+reports/*_before_*/**/*.parquet
+
+# 本地渲染预览与临时调试日志
+reports/*_render_check/
+reports/*_stdout.txt
+
+# Python / Jupyter / pytest / 编辑器缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.jupyter_kernels/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+.env
+.env.*
+.venv/
+*.parquet
+*.joblib
+*.db
+*.sqlite*
+data/processed/*indices*.csv

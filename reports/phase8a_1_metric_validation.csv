@@ -1,0 +1,13 @@
+﻿check_id,scope,result,detail
+V01,metric_id,PASS,"63 rows, 63 unique ids"
+V02,numeric columns,PASS,all numeric cells finite or blank
+V03,ci_low / ci_high,PASS,all CIs ordered and value-consistent
+V04,p_raw / p_adjusted,PASS,"all p-values in [0,1]"
+V05,source_file,PASS,19 distinct files all exist
+V06,source_field,PASS,all source_field values are concise field paths
+V07,strategy/model wording,PASS,no stale strategy names or forbidden causal wording
+V08,MD003 / MD004 stability,PASS,cross-seed stability wording and values verified against phase5b_1_stability_summary.csv
+V09,HV010–HV012 absolute CI,PASS,shifted P0-based absolute CIs removed; paired DR differences registered as HV013–HV018
+V10,HV013–HV018 vs B0 CIs,PASS,6 paired DR differences and CIs match family=B_secondary_vs_B0
+V11,asymptotic / bootstrap / total split,PASS,each interval source and unit registered separately
+V12,SE006 alignment,PASS,source_field / interpretation / limitations correctly aligned

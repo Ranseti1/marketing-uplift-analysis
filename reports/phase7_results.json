@@ -1,0 +1,58 @@
+{
+  "phase": "Phase 7.1 financial metric baseline corrections & experiment proposal calibration",
+  "n_test": 12800,
+  "c_grid": [
+    0.0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "g_grid": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "q_grid": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "assumptions_note": "All c/g/q scenarios are analytical assumptions, NOT Hillstrom actual costs or margins.",
+  "scenario_row_semantics": "1,500 scenario calculation records (not independent experiments/strategies); A_full_marketing and C_dynamic share the same 10 full strategies; same-budget incremental ROI is NaN and cost threshold is N/A.",
+  "v_p0": 0.8471423790846595,
+  "v_p1": 1.3183658857653793,
+  "p1_vs_p0_dr": 0.4712235066807197,
+  "b1_vs_p1_dr": 0.0255625300725671,
+  "b1_vs_p1_boot_ci": [
+    -0.4253003287500506,
+    0.4902214520431531
+  ],
+  "n_scenario_rows": 1500,
+  "n_break_even_rows": 375,
+  "n_top20_rows": 12,
+  "n_investment_rows": 36,
+  "frozen_sha256": {
+    "phase6_model_manifest.json": "5fe8ea1798fdda8b349100889b3f590b4d491d6f1a8f12613f188f37a1b3ac4a",
+    "phase6_frozen_predictions.parquet": "3c27a94ef217acda1577861ab731f6b287dc65225d8282a3f776ff325ab78719",
+    "phase6_frozen_policy_actions.parquet": "54aecf202bdd7a642c9229607985139722746ac24a448d57c68fc84815c73bce",
+    "phase6_frozen_step_summary.json": "60518d27acdfe151837d3eb6af412c17e3fb9f6db05043f540a8765d946de2e6"
+  },
+  "q100_degeneracy_assertion": "passed: all 7 budget strategies equal P1 at q=100%",
+  "marginal_returns": {
+    "exploratory": true,
+    "basis": "frozen B1 history-spend ranking",
+    "v_by_q": {
+      "0.0": 0.8471423790846595,
+      "0.1": 1.109265185273764,
+      "0.2": 1.3439284158379463,
+      "0.3": 1.4418709520131676,
+      "0.5": 1.3985242678583274,
+      "1.0": 1.3183658857653793
+    },
+    "n_bands": 5,
+    "n_scenario_rows": 60,
+    "additivity_assertion": "passed: sum(dq*MR)=V(1)-V(0) and sum(dq*MP)=dProfit(P1,P0)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "Hillstrom Email Marketing (scikit-uplift hillstrom-v1)",
+  "source_md5": "a68a81291f53a14f4e29002629803ba3",
+  "raw_csv_md5": "e52712042549a4f069fb38a2de05ebc4",
+  "raw_gz_md5": "a68a81291f53a14f4e29002629803ba3",
+  "n_rows": 64000,
+  "stable_row_id": "0..63999 = original CSV row order (0-based)",
+  "method": "train_test_split with stratify=segment|conversion, shuffle=True",
+  "random_state": 42,
+  "dev_size": 0.8,
+  "test_size": 0.2,
+  "dev_n": 51200,
+  "test_n": 12800,
+  "dev_conversions": 463,
+  "test_conversions": 115,
+  "dev_strata_counts": {
+    "Mens E-Mail|0": 16832,
+    "Mens E-Mail|1": 214,
+    "No E-Mail|0": 16947,
+    "No E-Mail|1": 98,
+    "Womens E-Mail|0": 16958,
+    "Womens E-Mail|1": 151
+  },
+  "test_strata_counts": {
+    "Mens E-Mail|0": 4208,
+    "Mens E-Mail|1": 53,
+    "No E-Mail|0": 4237,
+    "No E-Mail|1": 24,
+    "Womens E-Mail|0": 4240,
+    "Womens E-Mail|1": 38
+  },
+  "usage_rule": "Full 64,000 for overall ATE/descriptive; dev for model fitting & tuning (CV only); test strictly held out for final strategy evaluation, never used for feature selection or tuning."
+}

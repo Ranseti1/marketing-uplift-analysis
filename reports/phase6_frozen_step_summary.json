@@ -1,0 +1,56 @@
+{
+  "step": "A: frozen predictions and policy actions",
+  "n_test": 12800,
+  "n_columns_predictions": 21,
+  "n_columns_actions": 41,
+  "data_columns_loaded": [
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "zip_code",
+    "newbie",
+    "channel",
+    "split_indices.row_id",
+    "split_indices.split"
+  ],
+  "outcome_columns_loaded": [],
+  "tie_summary": {
+    "B1": {
+      "n_duplicate_score_values": 1120,
+      "n_rows_in_tied_values": 3974,
+      "tie_rule": "score descending, row_id ascending"
+    },
+    "B2": {
+      "n_duplicate_score_values": 253,
+      "n_rows_in_tied_values": 1568,
+      "tie_rule": "score descending, row_id ascending"
+    },
+    "B3": {
+      "n_duplicate_score_values": 253,
+      "n_rows_in_tied_values": 1568,
+      "tie_rule": "score descending, row_id ascending"
+    },
+    "B4-A": {
+      "n_duplicate_score_values": 253,
+      "n_rows_in_tied_values": 1568,
+      "tie_rule": "score descending, row_id ascending"
+    },
+    "B4-B": {
+      "n_duplicate_score_values": 253,
+      "n_rows_in_tied_values": 1568,
+      "tie_rule": "score descending, row_id ascending"
+    },
+    "B4-C": {
+      "n_duplicate_score_values": 253,
+      "n_rows_in_tied_values": 1568,
+      "tie_rule": "score descending, row_id ascending"
+    }
+  },
+  "budget_counts": {
+    "q10": 1280,
+    "q20": 2560,
+    "q30": 3840,
+    "q50": 6400
+  }
+}

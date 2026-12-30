@@ -1,0 +1,4 @@
+﻿cohort,n,share_pct,newbie_rate,avg_recency,median_recency,avg_history,median_history,multichannel_rate,web_rate,phone_rate,in_dup_group_rows,in_dup_group_pct,extra_duplicate_rows,visit_rate,conversion_rate,rpu
+全量用户,64000,100.0,0.50225,5.7637,6.0,242.0857,158.11,0.12128,0.44089,0.43783,7634,11.9281,6562,0.146781,0.009031,1.050908
+history=29.99,7947,12.4172,0.4939,6.5957,7.0,29.99,29.99,0.0,0.5056,0.4944,7570,95.2561,6530,0.120674,0.006921,1.003166
+其他历史消费,56053,87.5828,0.50343,5.6458,5.0,272.1558,189.09,0.13848,0.43172,0.42981,64,0.1142,32,0.150483,0.00933,1.057677

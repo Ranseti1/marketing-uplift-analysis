@@ -1,0 +1,467 @@
+{
+  "n": 64000,
+  "dev_n": 51200,
+  "test_n": 12800,
+  "module1_history": {
+    "mean": 242.08565578124998,
+    "std": 256.1586082922511,
+    "min": 29.99,
+    "max": 3345.93,
+    "skew": 2.423796695859206,
+    "kurtosis": 9.346729861072458,
+    "quantiles": {
+      "p10": 29.99,
+      "p25": 64.66,
+      "p50": 158.11,
+      "p75": 325.65749999999997,
+      "p90": 561.194,
+      "p95": 747.2624999999998,
+      "p99": 1218.664300000001
+    },
+    "gini": 0.5073036377945644,
+    "top_contrib": {
+      "top1pct": {
+        "n": 640,
+        "share_of_history_pct": 6.2694
+      },
+      "top5pct": {
+        "n": 3200,
+        "share_of_history_pct": 21.4112
+      },
+      "top10pct": {
+        "n": 6400,
+        "share_of_history_pct": 34.687
+      },
+      "top20pct": {
+        "n": 12800,
+        "share_of_history_pct": 53.7218
+      }
+    },
+    "top20_history": [
+      {
+        "history": 29.99,
+        "count": 7947,
+        "share_pct": 12.4172
+      },
+      {
+        "history": 53.79,
+        "count": 9,
+        "share_pct": 0.0141
+      },
+      {
+        "history": 81.2,
+        "count": 9,
+        "share_pct": 0.0141
+      },
+      {
+        "history": 33.18,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 44.14,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 72.97,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 60.51,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 35.4,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 67.68,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 47.03,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 41.89,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 88.09,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 40.43,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 142.94,
+        "count": 8,
+        "share_pct": 0.0125
+      },
+      {
+        "history": 42.07,
+        "count": 7,
+        "share_pct": 0.0109
+      },
+      {
+        "history": 64.26,
+        "count": 7,
+        "share_pct": 0.0109
+      },
+      {
+        "history": 82.03,
+        "count": 7,
+        "share_pct": 0.0109
+      },
+      {
+        "history": 86.79,
+        "count": 7,
+        "share_pct": 0.0109
+      },
+      {
+        "history": 55.58,
+        "count": 7,
+        "share_pct": 0.0109
+      },
+      {
+        "history": 37.46,
+        "count": 7,
+        "share_pct": 0.0109
+      }
+    ]
+  },
+  "module2_recency": [
+    {
+      "cohort": "1-3月(近期)",
+      "n": 22393,
+      "share_pct": 34.98906,
+      "avg_history": 320.89015,
+      "median_history": 219.29,
+      "avg_recency": 1.86389,
+      "median_recency": 2.0,
+      "newbie_rate": 0.53749,
+      "multichannel_rate": 0.1626,
+      "mens_only_rate": 0.43384,
+      "womens_only_rate": 0.43071,
+      "both_rate": 0.13544,
+      "neither_rate": 0.0,
+      "dimension": "recency_band"
+    },
+    {
+      "cohort": "4-6月(中期)",
+      "n": 14192,
+      "share_pct": 22.175,
+      "avg_history": 234.85758,
+      "median_history": 157.81,
+      "avg_recency": 4.96674,
+      "median_recency": 5.0,
+      "newbie_rate": 0.49309,
+      "multichannel_rate": 0.12183,
+      "mens_only_rate": 0.44891,
+      "womens_only_rate": 0.4492,
+      "both_rate": 0.10189,
+      "neither_rate": 0.0,
+      "dimension": "recency_band"
+    },
+    {
+      "cohort": "7-9月(较久)",
+      "n": 14014,
+      "share_pct": 21.89688,
+      "avg_history": 194.4411,
+      "median_history": 133.835,
+      "avg_recency": 8.16862,
+      "median_recency": 8.0,
+      "newbie_rate": 0.48023,
+      "multichannel_rate": 0.0954,
+      "mens_only_rate": 0.46653,
+      "womens_only_rate": 0.45562,
+      "both_rate": 0.07785,
+      "neither_rate": 0.0,
+      "dimension": "recency_band"
+    },
+    {
+      "cohort": "10-12月(长期)",
+      "n": 13401,
+      "share_pct": 20.93906,
+      "avg_history": 167.88243,
+      "median_history": 114.32,
+      "avg_recency": 10.60951,
+      "median_recency": 10.0,
+      "newbie_rate": 0.47608,
+      "multichannel_rate": 0.07873,
+      "mens_only_rate": 0.4622,
+      "womens_only_rate": 0.47228,
+      "both_rate": 0.06552,
+      "neither_rate": 0.0,
+      "dimension": "recency_band"
+    }
+  ],
+  "module3_preference": [
+    {
+      "cohort": "Mens Only",
+      "n": 28818,
+      "share_pct": 45.02812,
+      "avg_history": 209.62635,
+      "median_history": 135.845,
+      "avg_recency": 5.86689,
+      "median_recency": 6.0,
+      "newbie_rate": 0.49046,
+      "multichannel_rate": 0.10122,
+      "mens_only_rate": 1.0,
+      "womens_only_rate": 0.0,
+      "both_rate": 0.0,
+      "neither_rate": 0.0,
+      "dimension": "product_preference"
+    },
+    {
+      "cohort": "Womens Only",
+      "n": 28734,
+      "share_pct": 44.89688,
+      "avg_history": 210.1099,
+      "median_history": 135.98,
+      "avg_recency": 5.8855,
+      "median_recency": 6.0,
+      "newbie_rate": 0.49067,
+      "multichannel_rate": 0.09922,
+      "mens_only_rate": 0.0,
+      "womens_only_rate": 1.0,
+      "both_rate": 0.0,
+      "neither_rate": 0.0,
+      "dimension": "product_preference"
+    },
+    {
+      "cohort": "Both",
+      "n": 6448,
+      "share_pct": 10.075,
+      "avg_history": 529.64824,
+      "median_history": 432.595,
+      "avg_recency": 4.76008,
+      "median_recency": 4.0,
+      "newbie_rate": 0.60654,
+      "multichannel_rate": 0.30924,
+      "mens_only_rate": 0.0,
+      "womens_only_rate": 0.0,
+      "both_rate": 1.0,
+      "neither_rate": 0.0,
+      "dimension": "product_preference"
+    }
+  ],
+  "module4_channel": [
+    {
+      "cohort": "Web",
+      "n": 28217,
+      "share_pct": 44.08906,
+      "avg_history": 204.37502,
+      "median_history": 131.68,
+      "avg_recency": 5.90463,
+      "median_recency": 6.0,
+      "newbie_rate": 0.48542,
+      "multichannel_rate": 0.0,
+      "mens_only_rate": 0.46008,
+      "womens_only_rate": 0.45969,
+      "both_rate": 0.08024,
+      "neither_rate": 0.0,
+      "dimension": "channel"
+    },
+    {
+      "cohort": "Phone",
+      "n": 28021,
+      "share_pct": 43.78281,
+      "avg_history": 202.80718,
+      "median_history": 131.39,
+      "avg_recency": 5.89754,
+      "median_recency": 6.0,
+      "newbie_rate": 0.49331,
+      "multichannel_rate": 0.0,
+      "mens_only_rate": 0.46105,
+      "womens_only_rate": 0.4608,
+      "both_rate": 0.07816,
+      "neither_rate": 0.0,
+      "dimension": "channel"
+    },
+    {
+      "cohort": "Multichannel",
+      "n": 7762,
+      "share_pct": 12.12812,
+      "avg_history": 520.97037,
+      "median_history": 450.11,
+      "avg_recency": 4.76849,
+      "median_recency": 4.0,
+      "newbie_rate": 0.59572,
+      "multichannel_rate": 1.0,
+      "mens_only_rate": 0.37581,
+      "womens_only_rate": 0.3673,
+      "both_rate": 0.25689,
+      "neither_rate": 0.0,
+      "dimension": "channel"
+    }
+  ],
+  "module4_region": [
+    {
+      "cohort": "Urban",
+      "n": 25661,
+      "share_pct": 40.09531,
+      "avg_history": 243.58992,
+      "median_history": 160.28,
+      "avg_recency": 5.73208,
+      "median_recency": 5.0,
+      "newbie_rate": 0.5031,
+      "multichannel_rate": 0.12342,
+      "mens_only_rate": 0.4499,
+      "womens_only_rate": 0.4471,
+      "both_rate": 0.103,
+      "neither_rate": 0.0,
+      "dimension": "zip_display"
+    },
+    {
+      "cohort": "Suburban",
+      "n": 28776,
+      "share_pct": 44.9625,
+      "avg_history": 240.48891,
+      "median_history": 155.52,
+      "avg_recency": 5.8031,
+      "median_recency": 6.0,
+      "newbie_rate": 0.50337,
+      "multichannel_rate": 0.12041,
+      "mens_only_rate": 0.44989,
+      "womens_only_rate": 0.45097,
+      "both_rate": 0.09915,
+      "neither_rate": 0.0,
+      "dimension": "zip_display"
+    },
+    {
+      "cohort": "Rural",
+      "n": 9563,
+      "share_pct": 14.94219,
+      "avg_history": 242.85393,
+      "median_history": 159.58,
+      "avg_recency": 5.73021,
+      "median_recency": 5.0,
+      "newbie_rate": 0.4966,
+      "multichannel_rate": 0.11816,
+      "mens_only_rate": 0.45247,
+      "womens_only_rate": 0.44798,
+      "both_rate": 0.09955,
+      "neither_rate": 0.0,
+      "dimension": "zip_display"
+    }
+  ],
+  "module5_funnel": {
+    "stages": [
+      {
+        "stage": "1_随机分配客户(含对照组)",
+        "n": 64000,
+        "pct_of_total": 100.0,
+        "pct_of_prev": 100.0
+      },
+      {
+        "stage": "2_两周内访问网站",
+        "n": 9394,
+        "pct_of_total": 14.6781,
+        "pct_of_prev": 14.6781
+      },
+      {
+        "stage": "3_两周内完成购买",
+        "n": 578,
+        "pct_of_total": 0.9031,
+        "pct_of_prev": 6.1529
+      },
+      {
+        "stage": "4_产生消费金额",
+        "n": 578,
+        "pct_of_total": 0.9031,
+        "pct_of_prev": 100.0
+      }
+    ],
+    "summary": {
+      "overall_visit_rate": 0.146781,
+      "overall_conversion_rate": 0.009031,
+      "visit_to_purchase_rate": 0.061529,
+      "overall_rpu": 1.050908,
+      "arppu": 116.3635,
+      "total_spend": 67258.13
+    }
+  },
+  "module6_spend": {
+    "zero_share_pct": 99.0969,
+    "positive_n": 578,
+    "mean_all": 1.0509,
+    "std_all": 15.0364,
+    "skew_all": 20.5906,
+    "kurtosis_all": 510.9894,
+    "p95_all": 0.0,
+    "p99_all": 0.0,
+    "p999_all": 243.6604900000019,
+    "max_all": 499.0,
+    "count_499": 12,
+    "positive_mean": 116.3635,
+    "positive_median": 80.795,
+    "positive_std": 107.8715,
+    "positive_skew": 1.761,
+    "positive_kurtosis": 2.8985,
+    "positive_p95": 362.2,
+    "positive_p99": 499.0,
+    "positive_top1pct_share_of_positive_spend": 3.7096,
+    "positive_top1pct_share_of_total_spend": 3.7096
+  },
+  "module7_cuped": [
+    {
+      "covariate": "history",
+      "outcome": "visit",
+      "pearson_r": 0.06284,
+      "spearman_r": 0.068972,
+      "theoretical_vr_pct": 0.3949,
+      "dev_n": 51200
+    },
+    {
+      "covariate": "history",
+      "outcome": "conversion",
+      "pearson_r": 0.026156,
+      "spearman_r": 0.02228,
+      "theoretical_vr_pct": 0.0684,
+      "dev_n": 51200
+    },
+    {
+      "covariate": "history",
+      "outcome": "spend",
+      "pearson_r": 0.020397,
+      "spearman_r": 0.022245,
+      "theoretical_vr_pct": 0.0416,
+      "dev_n": 51200
+    },
+    {
+      "covariate": "recency",
+      "outcome": "visit",
+      "pearson_r": -0.072775,
+      "spearman_r": -0.073754,
+      "theoretical_vr_pct": 0.5296,
+      "dev_n": 51200
+    },
+    {
+      "covariate": "recency",
+      "outcome": "conversion",
+      "pearson_r": -0.023253,
+      "spearman_r": -0.024262,
+      "theoretical_vr_pct": 0.0541,
+      "dev_n": 51200
+    },
+    {
+      "covariate": "recency",
+      "outcome": "spend",
+      "pearson_r": -0.016949,
+      "spearman_r": -0.024249,
+      "theoretical_vr_pct": 0.0287,
+      "dev_n": 51200
+    }
+  ]
+}

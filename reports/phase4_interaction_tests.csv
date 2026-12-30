@@ -1,0 +1,22 @@
+﻿dimension,dimension_label,metric,reference_segment,reference_subgroup,n_interaction_terms,model,F_stat,df_num,df_denom,p_raw,is_primary_rpu,family,p_adj,method,significant
+product_preference,历史商品偏好,Visit,No E-Mail,Mens Only,4,LPM + HC3,23.809198471101052,4,51191,1.0588057875960631e-19,False,探索性检验族：其余指标与非优先分群交互联合检验,1.9058504176729135e-18,BH-FDR,True
+product_preference,历史商品偏好,Conversion,No E-Mail,Mens Only,4,LPM + HC3,2.09770794041863,4,51191,0.07828276987440015,False,探索性检验族：其余指标与非优先分群交互联合检验,0.4434956561543157,BH-FDR,False
+product_preference,历史商品偏好,RPU,No E-Mail,Mens Only,4,OLS + HC3,1.593983999555128,4,51191,0.17279512511527415,True,主要检验族：3 项 RPU 交互联合检验,0.3455902502305483,Holm,False
+history_quintile,历史消费五分位,Visit,No E-Mail,Q1,8,LPM + HC3,1.410006455954666,8,51185,0.18636126867853017,False,探索性检验族：其余指标与非优先分群交互联合检验,0.48404364669261885,BH-FDR,False
+history_quintile,历史消费五分位,Conversion,No E-Mail,Q1,8,LPM + HC3,2.577065547780802,8,51185,0.00824792450000342,False,探索性检验族：其余指标与非优先分群交互联合检验,0.07423132050003078,BH-FDR,False
+history_quintile,历史消费五分位,RPU,No E-Mail,Q1,8,OLS + HC3,2.3532092767371395,8,51185,0.015833652366447536,True,主要检验族：3 项 RPU 交互联合检验,0.04750095709934261,Holm,True
+recency_band,购买间隔,Visit,No E-Mail,1-3月,6,LPM + HC3,0.5590038744591067,6,51188,0.7632761808284669,False,探索性检验族：其余指标与非优先分群交互联合检验,0.8081747797007297,BH-FDR,False
+recency_band,购买间隔,Conversion,No E-Mail,1-3月,6,LPM + HC3,0.3900269293271725,6,51188,0.8859057231567138,False,探索性检验族：其余指标与非优先分群交互联合检验,0.8859057231567138,BH-FDR,False
+recency_band,购买间隔,RPU,No E-Mail,1-3月,6,OLS + HC3,0.8942518834803335,6,51188,0.49786694064669534,True,主要检验族：3 项 RPU 交互联合检验,0.49786694064669534,Holm,False
+is_29_99,$29.99 特殊客群,Visit,No E-Mail,其他消费客群,2,LPM + HC3,0.5779353616705958,2,51194,0.5610592088536503,False,探索性检验族：其余指标与非优先分群交互联合检验,0.7213618399546933,BH-FDR,False
+is_29_99,$29.99 特殊客群,Conversion,No E-Mail,其他消费客群,2,LPM + HC3,0.7600851499309229,2,51194,0.46763188407024525,False,探索性检验族：其余指标与非优先分群交互联合检验,0.7028807264034055,BH-FDR,False
+is_29_99,$29.99 特殊客群,RPU,No E-Mail,其他消费客群,2,OLS + HC3,1.1744502773183263,2,51194,0.30899711618483805,False,探索性检验族：其余指标与非优先分群交互联合检验,0.6179942323696761,BH-FDR,False
+newbie,新老客户,Visit,No E-Mail,老客,2,LPM + HC3,1.670096287077129,2,51194,0.18823919593601846,False,探索性检验族：其余指标与非优先分群交互联合检验,0.48404364669261885,BH-FDR,False
+newbie,新老客户,Conversion,No E-Mail,老客,2,LPM + HC3,2.0493661222612762,2,51194,0.1288270994895775,False,探索性检验族：其余指标与非优先分群交互联合检验,0.46377755816247895,BH-FDR,False
+newbie,新老客户,RPU,No E-Mail,老客,2,OLS + HC3,2.3172495503937207,2,51194,0.0985545902565146,False,探索性检验族：其余指标与非优先分群交互联合检验,0.4434956561543157,BH-FDR,False
+channel,历史渠道,Visit,No E-Mail,Web,4,LPM + HC3,0.5276656228052233,4,51191,0.715414177458535,False,探索性检验族：其余指标与非优先分群交互联合检验,0.8081747797007297,BH-FDR,False
+channel,历史渠道,Conversion,No E-Mail,Web,4,LPM + HC3,0.5117994692145339,4,51191,0.7270782880172709,False,探索性检验族：其余指标与非优先分群交互联合检验,0.8081747797007297,BH-FDR,False
+channel,历史渠道,RPU,No E-Mail,Web,4,OLS + HC3,0.7624449804737189,4,51191,0.5495348772233472,False,探索性检验族：其余指标与非优先分群交互联合检验,0.7213618399546933,BH-FDR,False
+zip_code,地区类型,Visit,No E-Mail,Suburban,4,LPM + HC3,1.3129090859141812,4,51191,0.26245442904188426,False,探索性检验族：其余指标与非优先分群交互联合检验,0.5905224653442396,BH-FDR,False
+zip_code,地区类型,Conversion,No E-Mail,Suburban,4,LPM + HC3,1.0620343815805586,4,51191,0.37347627001548944,False,探索性检验族：其余指标与非优先分群交互联合检验,0.6722572860278809,BH-FDR,False
+zip_code,地区类型,RPU,No E-Mail,Suburban,4,OLS + HC3,0.8903915851363884,4,51191,0.46858715093560366,False,探索性检验族：其余指标与非优先分群交互联合检验,0.7028807264034055,BH-FDR,False

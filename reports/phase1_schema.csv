@@ -1,0 +1,13 @@
+﻿column,dtype,non_null,missing,missing_pct,nunique
+recency,int64,64000,0,0.0,12
+history_segment,object,64000,0,0.0,7
+history,float64,64000,0,0.0,34833
+mens,int64,64000,0,0.0,2
+womens,int64,64000,0,0.0,2
+zip_code,object,64000,0,0.0,3
+newbie,int64,64000,0,0.0,2
+channel,object,64000,0,0.0,3
+segment,object,64000,0,0.0,3
+visit,int64,64000,0,0.0,2
+conversion,int64,64000,0,0.0,2
+spend,float64,64000,0,0.0,429

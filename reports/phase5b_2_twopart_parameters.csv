@@ -1,0 +1,16 @@
+﻿fold_id,model_name,feature_version,target,param_name,param_value,inner_cv_score,inner_cv_metric
+0,M7-A_TwoPart,A,spend,global_positive_mean,114.36180592991914,,none
+0,M7-B_TwoPart,A,spend,shrink_m,50.0,,none
+0,M7-C_TwoPart,A,spend,gamma_alpha,10.0,11634.195476056668,mse
+1,M7-A_TwoPart,A,spend,global_positive_mean,112.7187870619946,,none
+1,M7-B_TwoPart,A,spend,shrink_m,50.0,,none
+1,M7-C_TwoPart,A,spend,gamma_alpha,1.0,10886.598402319805,mse
+2,M7-A_TwoPart,A,spend,global_positive_mean,114.97997297297299,,none
+2,M7-B_TwoPart,A,spend,shrink_m,50.0,,none
+2,M7-C_TwoPart,A,spend,gamma_alpha,1.0,11133.415062483195,mse
+3,M7-A_TwoPart,A,spend,global_positive_mean,114.56535135135135,,none
+3,M7-B_TwoPart,A,spend,shrink_m,50.0,,none
+3,M7-C_TwoPart,A,spend,gamma_alpha,1.0,12015.652957413913,mse
+4,M7-A_TwoPart,A,spend,global_positive_mean,112.51948648648649,,none
+4,M7-B_TwoPart,A,spend,shrink_m,50.0,,none
+4,M7-C_TwoPart,A,spend,gamma_alpha,10.0,10949.470379332633,mse

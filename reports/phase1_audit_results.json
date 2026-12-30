@@ -1,0 +1,121 @@
+{
+  "n_rows": 64000,
+  "n_cols": 12,
+  "total_missing": 0,
+  "duplicate_full_rows": 6562,
+  "duplicate_prefeature_rows": 7791,
+  "srm": {
+    "chi2": 0.20253125000000002,
+    "p": 0.9036929575604196,
+    "counts": {
+      "No E-Mail": 21306,
+      "Mens E-Mail": 21307,
+      "Womens E-Mail": 21387
+    }
+  },
+  "balance": {
+    "max_abs_smd": 0.016899120365944938,
+    "n_smd_gt_0_1": 0,
+    "n_smd_gt_0_05": 0,
+    "pairs": 3,
+    "features_compared": 18
+  },
+  "mde_design": {
+    "n_per_group": 21306,
+    "alpha_2sided": 0.016666666666666666,
+    "power": 0.8,
+    "visit_abs_pp": 0.965700521535272,
+    "conversion_abs_pp": 0.2365380316284738,
+    "spend_abs_usd": 0.3632745488128838,
+    "baseline_visit_rate": 0.10616727682343002,
+    "baseline_conversion_rate": 0.005726086548390125,
+    "baseline_spend_std": 11.588199681272135
+  },
+  "checks": [
+    {
+      "check": "01_行数与列数",
+      "result": "64000 行 × 12 列",
+      "status": "PASS",
+      "note": "与官方数据集说明一致"
+    },
+    {
+      "check": "02_缺失值",
+      "result": "总缺失单元格 0",
+      "status": "PASS",
+      "note": "逐列明细见 schema"
+    },
+    {
+      "check": "03_重复行",
+      "result": "完全重复 6562 行（涉及 7634 行 / 11.93%）；实验前特征重复 7791 行；特征+分组重复 7130 行；各组重复率 {'No E-Mail': 0.11992, 'Mens E-Mail': 0.11752, 'Womens E-Mail': 0.1204}",
+      "status": "PASS",
+      "note": "无唯一客户 ID；重复率三组几乎相同且 conversion=1 的重复行数为 0，符合粗粒度离散特征下的自然碰撞，不做自动去重"
+    },
+    {
+      "check": "04_二元变量合法性",
+      "result": "{'mens': [0, 1], 'womens': [0, 1], 'newbie': [0, 1], 'visit': [0, 1], 'conversion': [0, 1]}",
+      "status": "PASS",
+      "note": "取值必须为 {0,1}"
+    },
+    {
+      "check": "05_分类变量取值",
+      "result": "{'history_segment': ['1) $0 - $100', '2) $100 - $200', '3) $200 - $350', '4) $350 - $500', '5) $500 - $750', '6) $750 - $1,000', '7) $1,000 +'], 'zip_code': ['Rural', 'Surburban', 'Urban'], 'channel': ['Multichannel', 'Phone', 'Web'], 'segment': ['Mens E-Mail', 'No E-Mail', 'Womens E-Mail']}",
+      "status": "PASS",
+      "note": "类别集合封闭且无未知值；zip_code 原始拼写 'Surburban' 保留在 raw 字段，展示层统一规范为 'Suburban'"
+    },
+    {
+      "check": "06_数值范围",
+      "result": "{'recency': {'min': 1.0, 'p50': 6.0, 'p95': 11.0, 'max': 12.0, 'mean': 5.7637, 'std': 3.5076}, 'history': {'min': 29.99, 'p50': 158.11, 'p95': 747.2624999999998, 'max': 3345.93, 'mean': 242.0857, 'std': 256.1586}, 'spend': {'min': 0.0, 'p50': 0.0, 'p95': 0.0, 'max': 499.0, 'mean': 1.0509, 'std': 15.0364}}",
+      "status": "PASS",
+      "note": "recency 单位月，history/spend 单位美元"
+    },
+    {
+      "check": "07_结果变量逻辑一致性",
+      "result": "conversion=1 且 spend<=0: 0；conversion=0 且 spend>0: 0；visit=0 且 conversion=1: 0",
+      "status": "PASS",
+      "note": "购买必然伴随访问与正消费，符合业务定义"
+    },
+    {
+      "check": "08_SRM 卡方拟合优度 (1:1:1)",
+      "result": "χ²=0.2025, df=2, p=0.9037；各组 {'No E-Mail': 21306, 'Mens E-Mail': 21307, 'Womens E-Mail': 21387}",
+      "status": "PASS",
+      "note": "SRM 仅提供分配异常诊断证据，p>0.001 表示未发现样本比例失衡，不能单独证明随机化执行过程完全无误"
+    },
+    {
+      "check": "09_实验前协变量平衡 (SMD)",
+      "result": "两两比较共 54 项；max|SMD|=0.0169；|SMD|>0.1 项数=0",
+      "status": "PASS",
+      "note": "连续变量 + 分类变量 one-hot；阈值 0.1（严格口径 0.05）"
+    },
+    {
+      "check": "10_描述性结果概览（不做显著性推断）",
+      "result": {
+        "No E-Mail": {
+          "n": 21306,
+          "visit_rate": 0.10617,
+          "conversion_rate": 0.00573,
+          "rpu": 0.65279,
+          "spend_pos": 114.0027,
+          "spend_max": 499.0
+        },
+        "Mens E-Mail": {
+          "n": 21307,
+          "visit_rate": 0.18276,
+          "conversion_rate": 0.01253,
+          "rpu": 1.42262,
+          "spend_pos": 113.52693,
+          "spend_max": 499.0
+        },
+        "Womens E-Mail": {
+          "n": 21387,
+          "visit_rate": 0.1514,
+          "conversion_rate": 0.00884,
+          "rpu": 1.0772,
+          "spend_pos": 121.89476,
+          "spend_max": 499.0
+        }
+      },
+      "status": "INFO",
+      "note": "Phase 1 仅核对量级；ATE 与显著性检验留待 Phase 4"
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "phase": "Phase 3 A/B Experiment Evaluation",
+  "n_rows": 64000,
+  "alpha": 0.05,
+  "holm_family_size": 9,
+  "bootstrap": {
+    "n_boot": 10000,
+    "seed": 42,
+    "unit": "customer",
+    "includes_zero_spend": true
+  },
+  "sql_python_reconciliation": {
+    "group_metrics_pass": true,
+    "pairwise_rpu_pass": true,
+    "tolerance": 0.0001,
+    "max_abs_diff_by_column": {
+      "n": 0.0,
+      "visits": 0.0,
+      "conversions": 0.0,
+      "total_spend": 0.0,
+      "visit_rate": 3.834104830013896e-07,
+      "conversion_rate": 1.4405947538348451e-07,
+      "visit_to_purchase_rate": 4.288240495128881e-07,
+      "rpu": 4.889942271102399e-07,
+      "arppu": 1.6104867484045826e-07,
+      "spend_mean": 4.889942271102399e-07,
+      "spend_std": 4.7073654130258547e-07,
+      "spend_se": 4.994041846728692e-09,
+      "n_499": 0.0,
+      "spend_499": 0.0
+    },
+    "pairwise_check": [
+      {
+        "comparison": "Mens E-Mail-No E-Mail",
+        "sql_rpu_diff": 0.769827,
+        "py_rpu_diff": 0.769827,
+        "sql_rpu_se": 0.14524656,
+        "py_rpu_se": 0.14524656,
+        "max_abs_diff": 1.6e-07
+      },
+      {
+        "comparison": "Mens E-Mail-Womens E-Mail",
+        "sql_rpu_diff": 0.345415,
+        "py_rpu_diff": 0.345415,
+        "sql_rpu_se": 0.15961741,
+        "py_rpu_se": 0.15961741,
+        "max_abs_diff": 6e-08
+      },
+      {
+        "comparison": "Womens E-Mail-No E-Mail",
+        "sql_rpu_diff": 0.424412,
+        "py_rpu_diff": 0.424412,
+        "sql_rpu_se": 0.13033286,
+        "py_rpu_se": 0.13033286,
+        "max_abs_diff": 2.2e-07
+      }
+    ]
+  },
+  "group_metrics": [
+    {
+      "segment": "No E-Mail",
+      "n": 21306,
+      "visits": 2262,
+      "conversions": 122,
+      "total_spend": 13908.33,
+      "visit_rate": 0.10616727682343002,
+      "conversion_rate": 0.005726086548390125,
+      "visit_to_purchase_rate": 0.053934571175950484,
+      "rpu": 0.6527893551112363,
+      "arppu": 114.00270491803279,
+      "spend_mean": 0.6527893551112363,
+      "spend_std": 11.588199681272135,
+      "spend_se": 0.07938985500595816,
+      "n_499": 2,
+      "spend_499": 998.0,
+      "sql_python_max_abs_diff": 4.889942271102399e-07
+    },
+    {
+      "segment": "Mens E-Mail",
+      "n": 21307,
+      "visits": 3894,
+      "conversions": 267,
+      "total_spend": 30311.69,
+      "visit_rate": 0.18275684047496127,
+      "conversion_rate": 0.01253109306800582,
+      "visit_to_purchase_rate": 0.06856702619414484,
+      "rpu": 1.422616511005773,
+      "arppu": 113.52692883895132,
+      "spend_mean": 1.422616511005773,
+      "spend_std": 17.754205103738702,
+      "spend_se": 0.1216298244108414,
+      "n_499": 6,
+      "spend_499": 2994.0,
+      "sql_python_max_abs_diff": 4.889942271102399e-07
+    },
+    {
+      "segment": "Womens E-Mail",
+      "n": 21387,
+      "visits": 3238,
+      "conversions": 189,
+      "total_spend": 23038.11,
+      "visit_rate": 0.151400383410483,
+      "conversion_rate": 0.008837144059475383,
+      "visit_to_purchase_rate": 0.05836936380481779,
+      "rpu": 1.0772015710478329,
+      "arppu": 121.8947619047619,
+      "spend_mean": 1.0772015710478329,
+      "spend_std": 15.116106470736542,
+      "spend_se": 0.10336297661408068,
+      "n_499": 4,
+      "spend_499": 1996.0,
+      "sql_python_max_abs_diff": 4.889942271102399e-07
+    }
+  ],
+  "ate_results": [
+    {
+      "comparison": "Mens-Control",
+      "treatment": "Mens E-Mail",
+      "control": "No E-Mail",
+      "metric": "Visit",
+      "unit": "pp",
+      "mean_treat": 0.18275684047496127,
+      "mean_ctrl": 0.10616727682343002,
+      "ate": 0.07658956365153125,
+      "ate_display": 7.6589563651531245,
+      "rel_lift": 0.721404616781399,
+      "se": 0.0033858083545245127,
+      "ci_low": 0.06995330808373154,
+      "ci_high": 0.08322674127411137,
+      "bonf_ci_low": 0.06720098356580631,
+      "bonf_ci_high": 0.08597814373725618,
+      "test_stat": 22.620761611974675,
+      "p_raw": 2.707655809356536e-113,
+      "fisher_p_robustness": 5.43735902795221e-113,
+      "test_name": "Two-proportion Wald Z (unpooled variance; Newcombe CI)",
+      "score_se0": 0.003406093773471671,
+      "score_z": 22.48604082719282,
+      "score_p": 5.685165482802317e-112,
+      "p_holm": 2.4368902284208824e-112,
+      "significant_holm": true,
+      "score_p_holm": 3.41109928968139e-111,
+      "score_significant_holm": 1.0,
+      "direction": "正向显著",
+      "business_interpretation": "访问率绝对变化 +7.659pp（相对 +72.1%），9 项 Holm 校正后显著（p=2.437e-112），方向为正向显著。"
+    },
+    {
+      "comparison": "Mens-Control",
+      "treatment": "Mens E-Mail",
+      "control": "No E-Mail",
+      "metric": "Conversion",
+      "unit": "pp",
+      "mean_treat": 0.01253109306800582,
+      "mean_ctrl": 0.005726086548390125,
+      "ate": 0.006805006519615695,
+      "ate_display": 0.6805006519615695,
+      "rel_lift": 1.188421876286328,
+      "se": 0.000920851175531638,
+      "ci_low": 0.005014344671481533,
+      "ci_high": 0.008640723396917826,
+      "bonf_ci_low": 0.004251558685818595,
+      "bonf_ci_high": 0.009358454353412794,
+      "test_stat": 7.389909141058475,
+      "p_raw": 1.4692917979258346e-13,
+      "fisher_p_robustness": 1.167425327483139e-13,
+      "test_name": "Two-proportion Wald Z (unpooled variance; Newcombe CI)",
+      "score_se0": 0.0009214490312496924,
+      "score_z": 7.385114410925771,
+      "score_p": 1.5232235005955427e-13,
+      "p_holm": 8.815750787555007e-13,
+      "significant_holm": true,
+      "score_p_holm": 4.569670501786629e-13,
+      "score_significant_holm": 1.0,
+      "direction": "正向显著",
+      "business_interpretation": "购买转化率绝对变化 +0.681pp（相对 +118.8%），9 项 Holm 校正后显著（p=8.816e-13），方向为正向显著。"
+    },
+    {
+      "comparison": "Mens-Control",
+      "treatment": "Mens E-Mail",
+      "control": "No E-Mail",
+      "metric": "RPU",
+      "unit": "USD",
+      "mean_treat": 1.422616511005773,
+      "mean_ctrl": 0.6527893551112363,
+      "ate": 0.7698271558945367,
+      "ate_display": 0.7698271558945367,
+      "rel_lift": 1.1792887703620059,
+      "se": 0.14524656024868676,
+      "ci_low": 0.4851397325684075,
+      "ci_high": 1.0545145792206658,
+      "bonf_ci_low": 0.36704601674240733,
+      "bonf_ci_high": 1.172608295046666,
+      "test_stat": 5.300140358411668,
+      "p_raw": 1.1638149682254859e-07,
+      "fisher_p_robustness": NaN,
+      "test_name": "Welch t",
+      "score_se0": NaN,
+      "score_z": NaN,
+      "score_p": NaN,
+      "p_holm": 5.81907484112743e-07,
+      "significant_holm": true,
+      "score_p_holm": NaN,
+      "score_significant_holm": NaN,
+      "direction": "正向显著",
+      "business_interpretation": "人均消费 RPU绝对变化 +0.770美元（相对 +117.9%），9 项 Holm 校正后显著（p=5.819e-07），方向为正向显著。"
+    },
+    {
+      "comparison": "Womens-Control",
+      "treatment": "Womens E-Mail",
+      "control": "No E-Mail",
+      "metric": "Visit",
+      "unit": "pp",
+      "mean_treat": 0.151400383410483,
+      "mean_ctrl": 0.10616727682343002,
+      "ate": 0.045233106587052985,
+      "ate_display": 4.523310658705299,
+      "rel_lift": 0.4260550702669102,
+      "se": 0.0032343863583279126,
+      "ci_low": 0.03889409535998813,
+      "ci_high": 0.051574342962213596,
+      "bonf_ci_low": 0.03626440777905375,
+      "bonf_ci_high": 0.05420180539505222,
+      "test_stat": 13.985065967949865,
+      "p_raw": 1.9229845896838316e-44,
+      "fisher_p_robustness": 2.3009944473809107e-44,
+      "test_name": "Two-proportion Wald Z (unpooled variance; Newcombe CI)",
+      "score_se0": 0.0032427070596437644,
+      "score_z": 13.949180655258505,
+      "score_p": 3.1824031593349214e-44,
+      "p_holm": 1.5383876717470653e-43,
+      "significant_holm": true,
+      "score_p_holm": 1.5912015796674606e-43,
+      "score_significant_holm": 1.0,
+      "direction": "正向显著",
+      "business_interpretation": "访问率绝对变化 +4.523pp（相对 +42.6%），9 项 Holm 校正后显著（p=1.538e-43），方向为正向显著。"
+    },
+    {
+      "comparison": "Womens-Control",
+      "treatment": "Womens E-Mail",
+      "control": "No E-Mail",
+      "metric": "Conversion",
+      "unit": "pp",
+      "mean_treat": 0.008837144059475383,
+      "mean_ctrl": 0.005726086548390125,
+      "ate": 0.003111057511085258,
+      "ate_display": 0.3111057511085258,
+      "rel_lift": 0.5433130436982172,
+      "se": 0.0008226578153482761,
+      "ci_low": 0.0015016571318770087,
+      "ci_high": 0.00474547131367293,
+      "bonf_ci_low": 0.0008298921367297816,
+      "bonf_ci_high": 0.005392222885440734,
+      "test_stat": 3.781715134825744,
+      "p_raw": 0.00015575153551172468,
+      "fisher_p_robustness": 0.00016499877634158652,
+      "test_name": "Two-proportion Wald Z (unpooled variance; Newcombe CI)",
+      "score_se0": 0.0008231266925873198,
+      "score_z": 3.77956095835785,
+      "score_p": 0.00015710512910668448,
+      "p_holm": 0.0006230061420468987,
+      "significant_holm": true,
+      "score_p_holm": 0.00031421025821336897,
+      "score_significant_holm": 1.0,
+      "direction": "正向显著",
+      "business_interpretation": "购买转化率绝对变化 +0.311pp（相对 +54.3%），9 项 Holm 校正后显著（p=0.000623），方向为正向显著。"
+    },
+    {
+      "comparison": "Womens-Control",
+      "treatment": "Womens E-Mail",
+      "control": "No E-Mail",
+      "metric": "RPU",
+      "unit": "USD",
+      "mean_treat": 1.0772015710478329,
+      "mean_ctrl": 0.6527893551112363,
+      "ate": 0.4244122159365966,
+      "ate_display": 0.4244122159365966,
+      "rel_lift": 0.6501518638646859,
+      "se": 0.13033285852919116,
+      "ci_low": 0.16895678988377866,
+      "ci_high": 0.6798676419894145,
+      "bonf_ci_low": 0.06298986129238571,
+      "bonf_ci_high": 0.7858345705808075,
+      "test_stat": 3.2563715760253915,
+      "p_raw": 0.0011293971023632519,
+      "fisher_p_robustness": NaN,
+      "test_name": "Welch t",
+      "score_se0": NaN,
+      "score_z": NaN,
+      "score_p": NaN,
+      "p_holm": 0.0022587942047265037,
+      "significant_holm": true,
+      "score_p_holm": NaN,
+      "score_significant_holm": NaN,
+      "direction": "正向显著",
+      "business_interpretation": "人均消费 RPU绝对变化 +0.424美元（相对 +65.0%），9 项 Holm 校正后显著（p=0.002259），方向为正向显著。"
+    },
+    {
+      "comparison": "Mens-Womens",
+      "treatment": "Mens E-Mail",
+      "control": "Womens E-Mail",
+      "metric": "Visit",
+      "unit": "pp",
+      "mean_treat": 0.18275684047496127,
+      "mean_ctrl": 0.151400383410483,
+      "ate": 0.03135645706447826,
+      "ate_display": 3.135645706447826,
+      "rel_lift": 0.20710949574984452,
+      "se": 0.0036079163153119004,
+      "ci_low": 0.024284125814801178,
+      "ci_high": 0.038427658709805516,
+      "bonf_ci_low": 0.021351989084583866,
+      "bonf_ci_high": 0.04136092504437265,
+      "test_stat": 8.691015623450658,
+      "p_raw": 3.592136337990252e-18,
+      "fisher_p_robustness": 3.7940513791891366e-18,
+      "test_name": "Two-proportion Wald Z (unpooled variance; Newcombe CI)",
+      "score_se0": 0.0036105989002298356,
+      "score_z": 8.68455841563632,
+      "score_p": 3.802165220636663e-18,
+      "p_holm": 2.5144954365931762e-17,
+      "significant_holm": true,
+      "score_p_holm": 1.520866088254665e-17,
+      "score_significant_holm": 1.0,
+      "direction": "正向显著",
+      "business_interpretation": "访问率绝对变化 +3.136pp（相对 +20.7%），9 项 Holm 校正后显著（p=2.514e-17），方向为正向显著。"
+    },
+    {
+      "comparison": "Mens-Womens",
+      "treatment": "Mens E-Mail",
+      "control": "Womens E-Mail",
+      "metric": "Conversion",
+      "unit": "pp",
+      "mean_treat": 0.01253109306800582,
+      "mean_ctrl": 0.008837144059475383,
+      "ate": 0.003693949008530437,
+      "ate_display": 0.3693949008530437,
+      "rel_lift": 0.4180025790764045,
+      "se": 0.000995138832370407,
+      "ci_low": 0.0017462848141901722,
+      "ci_high": 0.005662614423391559,
+      "bonf_ci_low": 0.0009345073491585343,
+      "bonf_ci_high": 0.006453390667902339,
+      "test_stat": 3.71199363181467,
+      "p_raw": 0.0002056331622177284,
+      "fisher_p_robustness": 0.00023273215752413862,
+      "test_name": "Two-proportion Wald Z (unpooled variance; Newcombe CI)",
+      "score_se0": 0.0009949805329099281,
+      "score_z": 3.7125842027552878,
+      "score_p": 0.0002051537746568838,
+      "p_holm": 0.0006230061420468987,
+      "significant_holm": true,
+      "score_p_holm": 0.00031421025821336897,
+      "score_significant_holm": 1.0,
+      "direction": "正向显著",
+      "business_interpretation": "购买转化率绝对变化 +0.369pp（相对 +41.8%），9 项 Holm 校正后显著（p=0.000623），方向为正向显著。"
+    },
+    {
+      "comparison": "Mens-Womens",
+      "treatment": "Mens E-Mail",
+      "control": "Womens E-Mail",
+      "metric": "RPU",
+      "unit": "USD",
+      "mean_treat": 1.422616511005773,
+      "mean_ctrl": 1.0772015710478329,
+      "ate": 0.34541493995794004,
+      "ate_display": 0.34541493995794004,
+      "rel_lift": 0.32065952115344803,
+      "se": 0.1596174148416542,
+      "ci_low": 0.03256144962609536,
+      "ci_high": 0.6582684302897848,
+      "bonf_ci_low": -0.09721471041027435,
+      "bonf_ci_high": 0.7880445903261544,
+      "test_stat": 2.1640178817618563,
+      "p_raw": 0.03046865118529923,
+      "fisher_p_robustness": NaN,
+      "test_name": "Welch t",
+      "score_se0": NaN,
+      "score_z": NaN,
+      "score_p": NaN,
+      "p_holm": 0.03046865118529923,
+      "significant_holm": true,
+      "score_p_holm": NaN,
+      "score_significant_holm": NaN,
+      "direction": "正向显著",
+      "business_interpretation": "人均消费 RPU绝对变化 +0.345美元（相对 +32.1%），9 项 Holm 校正后显著（p=0.03047），方向为正向显著。"
+    }
+  ],
+  "bootstrap_results": [
+    {
+      "comparison": "Mens-Control",
+      "n_boot": 10000,
+      "seed": 42,
+      "point_estimate": 0.7698271558945367,
+      "welch_ci_low": 0.4851397325684075,
+      "welch_ci_high": 1.0545145792206658,
+      "bootstrap_se": 0.1468008031050128,
+      "bootstrap_ci_low": 0.4822135367491143,
+      "bootstrap_ci_high": 1.0579769323203267,
+      "ci_width_welch": 0.5693748466522583,
+      "ci_width_bootstrap": 0.5757633955712125,
+      "n_diff_le_0": 0,
+      "prob_diff_le_0": 0.0,
+      "consistent_zero_exclusion": true,
+      "empirical_note": "0/10000 次组内 Bootstrap 重抽样中 ΔRPU≤0，占 0.00%；为重抽样分布的经验比例，不解释为真实效应方向的后验概率，也不是正式假设检验 P 值。"
+    },
+    {
+      "comparison": "Womens-Control",
+      "n_boot": 10000,
+      "seed": 42,
+      "point_estimate": 0.4244122159365966,
+      "welch_ci_low": 0.1689567898837786,
+      "welch_ci_high": 0.6798676419894145,
+      "bootstrap_se": 0.130321076191479,
+      "bootstrap_ci_low": 0.17465746589052053,
+      "bootstrap_ci_high": 0.6852821337153111,
+      "ci_width_welch": 0.5109108521056359,
+      "ci_width_bootstrap": 0.5106246678247905,
+      "n_diff_le_0": 3,
+      "prob_diff_le_0": 0.0003,
+      "consistent_zero_exclusion": true,
+      "empirical_note": "3/10000 次组内 Bootstrap 重抽样中 ΔRPU≤0，占 0.03%；为重抽样分布的经验比例，不解释为真实效应方向的后验概率，也不是正式假设检验 P 值。"
+    },
+    {
+      "comparison": "Mens-Womens",
+      "n_boot": 10000,
+      "seed": 42,
+      "point_estimate": 0.34541493995794,
+      "welch_ci_low": 0.0325614496260953,
+      "welch_ci_high": 0.6582684302897848,
+      "bootstrap_se": 0.15953847300545934,
+      "bootstrap_ci_low": 0.03483913136151768,
+      "bootstrap_ci_high": 0.6582390469299678,
+      "ci_width_welch": 0.6257069806636895,
+      "ci_width_bootstrap": 0.6233999155684501,
+      "n_diff_le_0": 162,
+      "prob_diff_le_0": 0.0162,
+      "consistent_zero_exclusion": true,
+      "empirical_note": "162/10000 次组内 Bootstrap 重抽样中 ΔRPU≤0，占 1.62%；为重抽样分布的经验比例，不解释为真实效应方向的后验概率，也不是正式假设检验 P 值。"
+    }
+  ],
+  "revenue_decomposition": [
+    {
+      "comparison": "Mens-Control",
+      "cvr_treat": 0.01253109306800582,
+      "cvr_ctrl": 0.005726086548390125,
+      "arppu_treat": 113.52692883895132,
+      "arppu_ctrl": 114.00270491803279,
+      "rpu_ctrl": 0.6527893551112363,
+      "rpu_treat": 1.422616511005773,
+      "rpu_actual_delta": 0.7698271558945367,
+      "cvr_contribution": 0.7741703205610241,
+      "arppu_contribution": -0.0043431646664875,
+      "sum_of_contributions": 0.7698271558945365,
+      "absolute_check_error": 1.1102230246251565e-16,
+      "check_pass": true,
+      "cvr_share_pct": 100.56417400103803,
+      "arppu_share_pct": -0.5641740010380326,
+      "signed_share_sum_pct": 100.0,
+      "shares_reported": true,
+      "cvr_share_of_abs_delta_pct": 100.56417400103803,
+      "arppu_share_of_abs_delta_pct": 0.5641740010380326
+    },
+    {
+      "comparison": "Womens-Control",
+      "cvr_treat": 0.008837144059475383,
+      "cvr_ctrl": 0.005726086548390125,
+      "arppu_treat": 121.8947619047619,
+      "arppu_ctrl": 114.00270491803279,
+      "rpu_ctrl": 0.6527893551112363,
+      "rpu_treat": 1.0772015710478329,
+      "rpu_actual_delta": 0.4244122159365966,
+      "cvr_contribution": 0.36694529300252043,
+      "arppu_contribution": 0.057466922934076146,
+      "sum_of_contributions": 0.42441221593659656,
+      "absolute_check_error": 5.551115123125783e-17,
+      "check_pass": true,
+      "cvr_share_pct": 86.45964447388545,
+      "arppu_share_pct": 13.540355526114542,
+      "signed_share_sum_pct": 99.99999999999999,
+      "shares_reported": true,
+      "cvr_share_of_abs_delta_pct": 86.45964447388545,
+      "arppu_share_of_abs_delta_pct": 13.540355526114542
+    },
+    {
+      "comparison": "Mens-Womens",
+      "cvr_treat": 0.01253109306800582,
+      "cvr_ctrl": 0.008837144059475383,
+      "arppu_treat": 113.52692883895132,
+      "arppu_ctrl": 121.8947619047619,
+      "rpu_ctrl": 1.0772015710478329,
+      "rpu_treat": 1.422616511005773,
+      "rpu_actual_delta": 0.34541493995794004,
+      "cvr_contribution": 0.43481786055464927,
+      "arppu_contribution": -0.08940292059670932,
+      "sum_of_contributions": 0.3454149399579399,
+      "absolute_check_error": 1.1102230246251565e-16,
+      "check_pass": true,
+      "cvr_share_pct": 125.88276019780602,
+      "arppu_share_pct": -25.882760197806036,
+      "signed_share_sum_pct": 99.99999999999999,
+      "shares_reported": true,
+      "cvr_share_of_abs_delta_pct": 125.88276019780602,
+      "arppu_share_of_abs_delta_pct": 25.882760197806036
+    }
+  ],
+  "cuped_summary": [
+    {
+      "covariate": "history",
+      "metric": "Conversion",
+      "mean": 0.11329,
+      "min": 0.08992,
+      "max": 0.15842
+    },
+    {
+      "covariate": "history",
+      "metric": "RPU",
+      "mean": 0.10895,
+      "min": 0.04031,
+      "max": 0.15499
+    },
+    {
+      "covariate": "history",
+      "metric": "Visit",
+      "mean": 0.41002,
+      "min": 0.38393,
+      "max": 0.4314
+    },
+    {
+      "covariate": "recency",
+      "metric": "Conversion",
+      "mean": 0.04484,
+      "min": 0.03228,
+      "max": 0.06053
+    },
+    {
+      "covariate": "recency",
+      "metric": "RPU",
+      "mean": -0.02301,
+      "min": -0.05607,
+      "max": 0.01281
+    },
+    {
+      "covariate": "recency",
+      "metric": "Visit",
+      "mean": 0.55899,
+      "min": 0.50975,
+      "max": 0.64151
+    }
+  ],
+  "cuped_overall_max_vr_pct": 0.6415081001786893,
+  "cuped_hc3_consistent_summary": [
+    {
+      "covariate": "history",
+      "metric": "Conversion",
+      "mean": 0.12265,
+      "min": 0.09928,
+      "max": 0.16779
+    },
+    {
+      "covariate": "history",
+      "metric": "RPU",
+      "mean": 0.11363,
+      "min": 0.045,
+      "max": 0.15967
+    },
+    {
+      "covariate": "history",
+      "metric": "Visit",
+      "mean": 0.41936,
+      "min": 0.39326,
+      "max": 0.44074
+    },
+    {
+      "covariate": "recency",
+      "metric": "Conversion",
+      "mean": 0.05421,
+      "min": 0.04165,
+      "max": 0.06988
+    },
+    {
+      "covariate": "recency",
+      "metric": "RPU",
+      "mean": -0.01832,
+      "min": -0.05137,
+      "max": 0.01749
+    },
+    {
+      "covariate": "recency",
+      "metric": "Visit",
+      "mean": 0.56831,
+      "min": 0.51907,
+      "max": 0.65083
+    }
+  ],
+  "cuped_hc3_consistent_max_vr_pct": 0.6508344222507567,
+  "signed_share_sum_check_pass": true,
+  "score_z_sensitivity_all_significant": true,
+  "high_spend_sensitivity": {
+    "count_499": 12,
+    "revenue_499": 5988.0,
+    "share_of_total_revenue_pct": 8.90301291457256,
+    "by_group": {
+      "No E-Mail": {
+        "n_499": 2,
+        "revenue_499": 998.0,
+        "share_of_group_revenue_pct": 7.17555594381209,
+        "rpu_contribution_499": 0.04684126537125692
+      },
+      "Mens E-Mail": {
+        "n_499": 6,
+        "revenue_499": 2994.0,
+        "share_of_group_revenue_pct": 9.877377341877011,
+        "rpu_contribution_499": 0.14051720091988548
+      },
+      "Womens E-Mail": {
+        "n_499": 4,
+        "revenue_499": 1996.0,
+        "share_of_group_revenue_pct": 8.663905155414223,
+        "rpu_contribution_499": 0.0933277224482162
+      }
+    },
+    "thresholds": {
+      "cap_pos_p98": 489.9874000000006,
+      "cap_pos_p95": 362.2
+    },
+    "scenarios": {
+      "original": {
+        "threshold": null,
+        "n_capped": 0,
+        "rpu_ate": {
+          "Mens-Control": 0.769827,
+          "Womens-Control": 0.424412,
+          "Mens-Womens": 0.345415
+        },
+        "rpu_p_holm": {
+          "Mens-Control": 5.82e-07,
+          "Womens-Control": 0.002258794,
+          "Mens-Womens": 0.030468651
+        },
+        "rpu_sig_holm": {
+          "Mens-Control": true,
+          "Womens-Control": true,
+          "Mens-Womens": true
+        },
+        "ranking_vs_control": [
+          [
+            "Mens-Control",
+            0.7698271558945367
+          ],
+          [
+            "Womens-Control",
+            0.4244122159365966
+          ]
+        ]
+      },
+      "cap_pos_p98": {
+        "threshold": 489.9874000000006,
+        "n_capped": 12,
+        "rpu_ate": {
+          "Mens-Control": 0.768135,
+          "Womens-Control": 0.423573,
+          "Mens-Womens": 0.344563
+        },
+        "rpu_p_holm": {
+          "Mens-Control": 5.57e-07,
+          "Womens-Control": 0.002220843,
+          "Mens-Womens": 0.030240696
+        },
+        "rpu_sig_holm": {
+          "Mens-Control": true,
+          "Womens-Control": true,
+          "Mens-Womens": true
+        },
+        "ranking_vs_control": [
+          [
+            "Mens-Control",
+            0.7681352445984934
+          ],
+          [
+            "Womens-Control",
+            0.423572609036693
+          ]
+        ]
+      },
+      "cap_pos_p95": {
+        "threshold": 362.2,
+        "n_capped": 28,
+        "rpu_ate": {
+          "Mens-Control": 0.737446,
+          "Womens-Control": 0.413489,
+          "Mens-Womens": 0.323957
+        },
+        "rpu_p_holm": {
+          "Mens-Control": 1.95e-07,
+          "Womens-Control": 0.001313745,
+          "Mens-Womens": 0.028730652
+        },
+        "rpu_sig_holm": {
+          "Mens-Control": true,
+          "Womens-Control": true,
+          "Mens-Womens": true
+        },
+        "ranking_vs_control": [
+          [
+            "Mens-Control",
+            0.7374464047868928
+          ],
+          [
+            "Womens-Control",
+            0.4134892360004091
+          ]
+        ]
+      }
+    }
+  },
+  "figures": [
+    "fig7_group_effects_ci",
+    "fig8_bootstrap_rpu",
+    "fig9_rpu_waterfall",
+    "fig10_ate_forest",
+    "fig11_cuped_highspend_sensitivity"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "phase": "Phase 6 frozen final models (DEV 51,200 refit; TEST outcomes untouched)",
+  "created_at_utc": "2026-12-25T16:38:02.730440+00:00",
+  "random_seed": 42,
+  "data_version": {
+    "raw_csv": "data/raw/hillstrom.csv",
+    "raw_csv_md5": "e52712042549a4f069fb38a2de05ebc4",
+    "n_rows": 64000,
+    "dev_n": 51200,
+    "dev_conversions": 463,
+    "test_n": 12800,
+    "split_seed": 42
+  },
+  "feature_set_A": {
+    "n_features": 9,
+    "columns": [
+      "recency_z",
+      "log_history_z",
+      "mens",
+      "womens",
+      "newbie",
+      "channel_Phone",
+      "channel_Multichannel",
+      "zip_Urban",
+      "zip_Rural"
+    ],
+    "interaction_design_columns": 29
+  },
+  "hyperparameter_selection_rule": "Full-dev (51,200) inner 3-fold stratified CV with seed=42, identical grids/scoring/tie-break as Phase 5A/5B; M6-L_A selected separately per arm on its full-dev arm subset; Ridge tie-break = smaller alpha, Logistic tie-break = larger C; no mode tie.",
+  "models": {
+    "M3_LogitInteract_A_conversion": {
+      "role": "B2/B3 purchase probability baseline; M7 stage 1",
+      "params": {
+        "C": 0.1
+      },
+      "inner_cv_metric": "log_loss",
+      "inner_cv_score": 0.05072606722225063,
+      "grid": [
+        {
+          "C": 0.01,
+          "score": 0.050838682397182346
+        },
+        {
+          "C": 0.1,
+          "score": 0.05072606722225063
+        },
+        {
+          "C": 1,
+          "score": 0.05080142571362564
+        },
+        {
+          "C": 10,
+          "score": 0.050833031430605635
+        }
+      ]
+    },
+    "M4-P_A_spend": {
+      "role": "partially regularized income model; main DR evaluation model; B4-A",
+      "params": {
+        "alpha_base": 1000,
+        "alpha_int": 1000000,
+        "scale": 0.03162277660168379
+      },
+      "implementation": "two-step: unpenalized OLS intercept+treatment main effects, then Ridge(alpha=alpha_base, fit_intercept=True) on residuals of [X, scale*X*T_M, scale*X*T_W]; NOT a strict joint partial-penalty least squares",
+      "inner_cv_metric": "mse",
+      "inner_cv_score": 217.90048626925304
+    },
+    "M6-L_A_spend": {
+      "role": "independent linear T-Learner; B4-C",
+      "params": {
+        "alpha_by_arm": {
+          "0": 3000,
+          "1": 100000,
+          "2": 30000
+        }
+      },
+      "implementation": "per-arm FeatureBuilder('A') + Ridge(alpha selected by arm-specific inner 3-fold CV on full dev arm subset)",
+      "inner_cv_metric": "mse",
+      "inner_cv_score_by_arm": {
+        "0": 108.94028880548673,
+        "1": 328.4672609585061,
+        "2": 215.53245296121193
+      }
+    },
+    "M7-A_TwoPart": {
+      "role": "Two-Part income model; DR sensitivity evaluation model; B4-B",
+      "params": {
+        "global_positive_mean": 113.82876889848812,
+        "n_positive_dev": 463
+      },
+      "implementation": "E[Spend|X,T] = P(Conversion=1|X,T) from frozen M3_LogitInteract_A_conversion * global positive-spend mean on full dev",
+      "inner_cv_metric": "none",
+      "inner_cv_score": null,
+      "stage1_model": "M3_LogitInteract_A_conversion"
+    }
+  },
+  "dr_evaluation": {
+    "main_model": "M4-P_A_spend",
+    "sensitivity_model": "M7-A_TwoPart",
+    "ipw": "e = 1/3 (known randomized assignment)"
+  },
+  "frozen_artifact": "reports/phase6_frozen_models.joblib",
+  "pre_registration": "docs/phase6_validation_plan.md v2"
+}

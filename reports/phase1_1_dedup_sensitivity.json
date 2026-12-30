@@ -1,0 +1,39 @@
+{
+  "full": {
+    "n": 64000,
+    "visit_rate": 0.146781,
+    "conversion_rate": 0.009031,
+    "conversions": 578,
+    "rpu": 1.050908
+  },
+  "dedup": {
+    "n": 57438,
+    "visit_rate": 0.156726,
+    "conversion_rate": 0.010063,
+    "conversions": 578,
+    "rpu": 1.170969
+  },
+  "cvr_rel_change_pct": 11.4245,
+  "visit_rel_change_pct": 6.7749,
+  "rpu_rel_change_pct": 11.4245,
+  "by_segment": {
+    "No E-Mail": {
+      "n": 19081,
+      "visit_rate": 0.115193,
+      "conversion_rate": 0.006394,
+      "rpu": 0.72891
+    },
+    "Mens E-Mail": {
+      "n": 19183,
+      "visit_rate": 0.193922,
+      "conversion_rate": 0.013919,
+      "rpu": 1.580133
+    },
+    "Womens E-Mail": {
+      "n": 19174,
+      "visit_rate": 0.160843,
+      "conversion_rate": 0.009857,
+      "rpu": 1.201529
+    }
+  }
+}

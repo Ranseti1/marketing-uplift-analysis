@@ -1,0 +1,13 @@
+﻿model_name,param_name,n_candidates,boundary_hits,selected,selected_values
+M1_NaturalConversion,C,20,10,5,0.1;0.1;0.1;1.0;0.1
+M2_ResponseMens,C,20,10,5,0.01;0.01;0.01;0.01;0.01
+M2_ResponseWomens,C,20,10,5,1.0;0.01;1.0;0.01;0.1
+M3_LogitInteract_A_conversion,C,20,10,5,0.1;0.1;0.1;0.1;0.1
+M3_LogitInteract_A_visit,C,20,10,5,10.0;0.1;1.0;0.1;0.1
+M3_LogitInteract_B_conversion,C,20,10,5,0.01;0.1;0.1;0.1;0.1
+M3_LogitInteract_B_visit,C,20,10,5,0.1;0.1;0.1;0.1;0.1
+M3_LogitInteract_C_conversion,C,20,10,5,0.1;0.1;0.1;0.1;0.1
+M3_LogitInteract_C_visit,C,20,10,5,0.1;0.1;0.1;0.1;0.1
+M4_RidgeInteract_A_spend,alpha,45,10,5,10000.0;10000.0;10000.0;10000.0;3000.0
+M4_RidgeInteract_B_spend,alpha,45,10,5,3000.0;10000.0;10000.0;3000.0;10000.0
+M4_RidgeInteract_C_spend,alpha,45,10,5,3000.0;3000.0;3000.0;3000.0;3000.0

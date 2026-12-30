@@ -1,0 +1,7 @@
+﻿covariate,outcome,pearson_r,spearman_r,theoretical_vr_pct,dev_n
+history,visit,0.06284,0.068972,0.3949,51200
+history,conversion,0.026156,0.02228,0.0684,51200
+history,spend,0.020397,0.022245,0.0416,51200
+recency,visit,-0.072775,-0.073754,0.5296,51200
+recency,conversion,-0.023253,-0.024262,0.0541,51200
+recency,spend,-0.016949,-0.024249,0.0287,51200

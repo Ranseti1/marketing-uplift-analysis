@@ -1,0 +1,83 @@
+﻿metric_id,change,field,before,after
+EC003,修正,metric_name_cn,全量营销 P1 预计增量贡献利润,全量营销 P1 人均增量贡献利润（渐近 CI）
+EC003,修正,value,1772.664354,0.1384894027
+EC003,修正,unit,美元（样本）,美元/人
+EC003,修正,source_field,"total_profit [scenario=A_full_marketing, strategy=P1, baseline=P0, g=0.4, c=0.05]","delta_profit [scenario=A_full_marketing, strategy=P1, baseline=P0, g=0.4, c=0.05]"
+EC003,修正,business_interpretation,"假设 g=40%、c=$0.05 时，P1 预计总增量贡献利润 $1,772.66（人均 $0.1385）",假设 g=40%、c=$0.05 时，P1 人均增量贡献利润 $0.1385
+EC003,修正,limitations,"利润 95% CI [−$0.1289, +$0.4059]/人 跨零；参数均为假设",利润 95% CI 跨零；参数均为假设，非企业真实利润
+EC003B,新增,整行,,全量营销 P1 样本总增量贡献利润
+EC004,修正,metric_name_cn,Top20% B1 预计增量贡献利润,历史消费金额排序 B1 人均增量贡献利润（渐近 CI）
+EC004,修正,value,2415.544508,0.1887144147
+EC004,修正,unit,美元（样本）,美元/人
+EC004,修正,source_field,"total_profit [scenario=B_budget, strategy=B1__q20, baseline=P0, g=0.4, c=0.05]","delta_profit [scenario=B_budget, strategy=B1__q20, baseline=P0, g=0.4, c=0.05]"
+EC004,修正,business_interpretation,"假设情景下 B1 Top20% 预计总增量贡献利润 $2,415.54（人均 $0.1887）",假设情景下 B1 人均增量贡献利润 $0.1887
+EC004B,新增,整行,,历史消费金额排序 B1 样本总增量贡献利润
+EC005,修正,metric_name_cn,B1 vs P1 预计贡献利润差,B1 vs P1 人均增量贡献利润差（渐近 CI）
+EC005,修正,value,642.880154,0.05022501203
+EC005,修正,unit,美元（样本）,美元/人
+EC005,修正,ci_low,-0.1301201315,-0.1801866963
+EC005,修正,ci_high,0.2360885808,0.2806367203
+EC005,修正,source_field,"total_profit_change [g=0.4, c=0.05]","delta_profit [g=0.4, c=0.05]"
+EC005,修正,business_interpretation,假设情景下点估计增加 $642.88；主要来自假设成本节约而非已证收入增益,假设情景下人均贡献利润差点估计 +$0.0502，主要来自假设成本节约而非已证收入增益
+EC005,修正,limitations,"渐近 CI [−$0.1802, +$0.2806]/人，Bootstrap CI [−$0.1301, +$0.2361]/人，均跨零",渐近 95% CI 跨零；Bootstrap 区间单独登记于 EC005B
+EC005B,新增,整行,,B1 vs P1 人均增量贡献利润差（Bootstrap CI）
+EC005C,新增,整行,,B1 vs P1 样本总增量贡献利润差
+EX004,修正,ci_low,0.06995330808,6.995330808
+EX004,修正,ci_high,0.08322674127,8.322674127
+EX004,修正,limitations,9 项 Holm 校正,9 项 Holm 校正；CI 由比例乘 100 转为百分点
+EX005,修正,ci_low,0.005014344671,0.5014344671
+EX005,修正,ci_high,0.008640723397,0.8640723397
+EX005,修正,limitations,9 项 Holm 校正,9 项 Holm 校正；CI 由比例乘 100 转为百分点
+EX006,修正,ci_low,0.03889409536,3.889409536
+EX006,修正,ci_high,0.05157434296,5.157434296
+EX006,修正,limitations,9 项 Holm 校正,9 项 Holm 校正；CI 由比例乘 100 转为百分点
+EX007,修正,ci_low,0.001501657132,0.1501657132
+EX007,修正,ci_high,0.004745471314,0.4745471314
+EX007,修正,limitations,9 项 Holm 校正,9 项 Holm 校正；CI 由比例乘 100 转为百分点
+EX008,修正,ci_low,0.02428412581,2.428412581
+EX008,修正,ci_high,0.03842765871,3.842765871
+EX008,修正,limitations,9 项 Holm 校正,9 项 Holm 校正；CI 由比例乘 100 转为百分点
+EX009,修正,ci_low,0.001746284814,0.1746284814
+EX009,修正,ci_high,0.005662614423,0.5662614423
+EX009,修正,limitations,9 项 Holm 校正,9 项 Holm 校正；CI 由比例乘 100 转为百分点
+HV001,修正,business_interpretation,Phase 1–5 全程未触碰的独立验证人群,Phase 4–5 建模与策略筛选未触碰的独立验证人群；Phase 1–3 全量实验效应估计包含该人群
+HV004,修正,business_interpretation,"同为发送 2,560 封时，历史消费排序预计人均收入高于随机触达 $0.4025（约 $5,153/样本）","同为发送 2,560 封时，历史消费金额排序预计人均收入高于随机触达 $0.4025（约 $5,153/样本）"
+HV006,修正,metric_name_cn,Top20% 相对全量营销收入差,历史消费金额排序 B1 相对全量营销收入差（渐近 CI）
+HV006,修正,source_field,"diff_dr [strategy_a=B1__q20, strategy_b=P1]","diff_dr / ci_low / ci_high [strategy_a=B1__q20, strategy_b=P1]"
+HV006,修正,limitations,"渐近 CI [−$0.5505, +$0.6016]；Bootstrap CI [−$0.4253, +$0.4902]；均跨零",渐近 95% CI 跨零；Bootstrap 区间单独登记于 HV006B
+HV006B,新增,整行,,历史消费金额排序 B1 相对全量营销收入差（Bootstrap CI）
+HV007,修正,metric_name_cn,独立 T-Learner B4-C vs B1 收入差,分臂线性 T-Learner B4-C vs B1 收入差
+HV007,修正,business_interpretation,B4-C 相对历史消费排序出现显著负向收入差（−$0.5340/人）,B4-C 相对历史消费金额排序出现显著负向收入差（−$0.5340/人）
+HV007,修正,limitations,保留样本主比较族之一；Holm p=0.007963；但不能仅凭此断言正则化是唯一原因,保留样本主比较族之一；Holm p=0.007963；但不能仅凭此断言正则化或模型收缩是唯一原因
+HV010,修正,metric_name_cn,B1 Top20% 预计人均收入,历史消费金额排序 B1 预计人均收入（点估计）
+HV010,修正,ci_low,1.004717404,
+HV010,修正,ci_high,1.683139428,
+HV010,修正,business_interpretation,同预算 20% 下各策略预计人均收入，用于七策略对比,DR 策略价值的点估计；相对 P0 的收入差区间见对应 u_vs_p0 字段
+HV010,修正,limitations,保留样本购买稀疏，区间较宽，未证明收入非劣或等效,不登记绝对策略收入的 95% CI：将相对 P0 的收入差区间平移到 P0 点估计会忽略 P0 自身不确定性与协方差；相对 B0 的配对 DR 区间单独登记于 HV013–HV018
+HV011,修正,metric_name_cn,B0 同预算随机触达预计人均收入,同预算随机触达 B0 预计人均收入（点估计）
+HV011,修正,ci_low,0.8076886953,
+HV011,修正,ci_high,1.075085466,
+HV011,修正,business_interpretation,同预算 20% 下各策略预计人均收入，用于七策略对比,DR 策略价值的点估计；相对 P0 的收入差区间见对应 u_vs_p0 字段
+HV011,修正,limitations,保留样本购买稀疏，区间较宽，未证明收入非劣或等效,不登记绝对策略收入的 95% CI：将相对 P0 的收入差区间平移到 P0 点估计会忽略 P0 自身不确定性与协方差；相对 B0 的配对 DR 区间单独登记于 HV013–HV018
+HV012,修正,metric_name_cn,P1 全量营销预计人均收入,全量营销 P1 预计人均收入（点估计）
+HV012,修正,ci_low,0.6498739603,
+HV012,修正,ci_high,1.986857811,
+HV012,修正,business_interpretation,同预算 20% 下各策略预计人均收入，用于七策略对比,DR 策略价值的点估计；相对 P0 的收入差区间见对应 u_vs_p0 字段
+HV012,修正,limitations,保留样本购买稀疏，区间较宽，未证明收入非劣或等效,不登记绝对策略收入的 95% CI：将相对 P0 的收入差区间平移到 P0 点估计会忽略 P0 自身不确定性与协方差；相对 B0 的配对 DR 区间单独登记于 HV013–HV018
+HV013,新增,整行,,B1 相对 B0 预计人均收入差
+HV014,新增,整行,,B4-B 相对 B0 预计人均收入差
+HV015,新增,整行,,B3 相对 B0 预计人均收入差
+HV016,新增,整行,,B4-A 相对 B0 预计人均收入差
+HV017,新增,整行,,B2 相对 B0 预计人均收入差
+HV018,新增,整行,,B4-C 相对 B0 预计人均收入差
+MD003,修正,metric_name_cn,8 个收入模型中最高增量排序相关性,8 个收入模型中最高跨种子预测稳定性（M7-A Two-Part）
+MD003,修正,business_interpretation,8 个收入模型 τ 相关系数跨度 0.0026–0.8816，模型之间的增量排序能力差异极大,跨种子预测相关系数衡量固定超参数下不同训练划分的预测一致性，不是预测增量与真实个体处理效应的相关性
+MD003,修正,limitations,开发集诊断，未直接转化为保留样本策略优势,真实个体处理效应不可直接观测；高稳定性不等于保留样本策略有效（M7-A 对应的 B4-B 相对 B1 收入差 −$0.1856，Holm p=0.4610）
+MD004,修正,metric_name_cn,M4-P_A 增量排序相关性,M4-P_A 跨种子预测稳定性
+MD004,修正,business_interpretation,线性正则化收入模型的增量排序相关性接近零,跨种子预测一致性接近零，说明该模型在不同划分下给出的增量预测高度不稳定
+MD004,修正,limitations,反映收入增量信号弱，不等于模型拟合误差大,衡量稳定性而非真实个体增量准确率；AUUC 与 DR 策略价值需分别评价
+SE006,修正,ci_low,因此无法从重叠样本中单独识别模型排序失效机制,
+SE006,修正,source_field,"                   n     share  ...  corr_tau_mens_mu0  corr_tau_mens_mu1
+customer_group                  ...                               ",purchases_t0 + purchases_t1 + purchases_t2 [customer_group=both_selected]
+SE006,修正,business_interpretation,purchases_t0 + purchases_t1 + purchases_t2 [customer_group=both_selected],共同选中的 62 人在三个实验臂中均无购买事件
+SE006,修正,limitations,共同选中的 62 人在三个实验臂中均无购买事件,因此无法从重叠样本中单独识别两套名单分歧的机制

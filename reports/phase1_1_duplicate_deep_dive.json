@@ -1,0 +1,215 @@
+{
+  "top20_history": [
+    {
+      "history": 29.99,
+      "count": 7947,
+      "share_pct": 12.4172
+    },
+    {
+      "history": 53.79,
+      "count": 9,
+      "share_pct": 0.0141
+    },
+    {
+      "history": 81.2,
+      "count": 9,
+      "share_pct": 0.0141
+    },
+    {
+      "history": 33.18,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 44.14,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 72.97,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 60.51,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 35.4,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 67.68,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 47.03,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 41.89,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 88.09,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 40.43,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 142.94,
+      "count": 8,
+      "share_pct": 0.0125
+    },
+    {
+      "history": 42.07,
+      "count": 7,
+      "share_pct": 0.0109
+    },
+    {
+      "history": 64.26,
+      "count": 7,
+      "share_pct": 0.0109
+    },
+    {
+      "history": 82.03,
+      "count": 7,
+      "share_pct": 0.0109
+    },
+    {
+      "history": 86.79,
+      "count": 7,
+      "share_pct": 0.0109
+    },
+    {
+      "history": 55.58,
+      "count": 7,
+      "share_pct": 0.0109
+    },
+    {
+      "history": 37.46,
+      "count": 7,
+      "share_pct": 0.0109
+    }
+  ],
+  "n_2999": 7947,
+  "share_2999_pct": 12.4172,
+  "dup_group_rows": 7634,
+  "dup_group_rows_2999": 7570,
+  "dup_group_rows_2999_share_pct": 99.1616,
+  "extra_dup_rows": 6562,
+  "extra_dup_rows_2999": 6530,
+  "extra_dup_rows_2999_share_pct": 99.5123,
+  "extra_dup_amount_top10": {
+    "29.99": 6530,
+    "193.26": 1,
+    "220.03": 1,
+    "131.86": 1,
+    "221.41": 1,
+    "37.06": 1,
+    "83.37": 1,
+    "75.95": 1,
+    "35.36": 1,
+    "34.5": 1
+  },
+  "comparison": [
+    {
+      "cohort": "全量用户",
+      "n": 64000,
+      "share_pct": 100.0,
+      "newbie_rate": 0.50225,
+      "avg_recency": 5.7637,
+      "median_recency": 6.0,
+      "avg_history": 242.0857,
+      "median_history": 158.11,
+      "multichannel_rate": 0.12128,
+      "web_rate": 0.44089,
+      "phone_rate": 0.43783,
+      "in_dup_group_rows": 7634,
+      "in_dup_group_pct": 11.9281,
+      "extra_duplicate_rows": 6562,
+      "visit_rate": 0.146781,
+      "conversion_rate": 0.009031,
+      "rpu": 1.050908
+    },
+    {
+      "cohort": "history=29.99",
+      "n": 7947,
+      "share_pct": 12.4172,
+      "newbie_rate": 0.4939,
+      "avg_recency": 6.5957,
+      "median_recency": 7.0,
+      "avg_history": 29.99,
+      "median_history": 29.99,
+      "multichannel_rate": 0.0,
+      "web_rate": 0.5056,
+      "phone_rate": 0.4944,
+      "in_dup_group_rows": 7570,
+      "in_dup_group_pct": 95.2561,
+      "extra_duplicate_rows": 6530,
+      "visit_rate": 0.120674,
+      "conversion_rate": 0.006921,
+      "rpu": 1.003166
+    },
+    {
+      "cohort": "其他历史消费",
+      "n": 56053,
+      "share_pct": 87.5828,
+      "newbie_rate": 0.50343,
+      "avg_recency": 5.6458,
+      "median_recency": 5.0,
+      "avg_history": 272.1558,
+      "median_history": 189.09,
+      "multichannel_rate": 0.13848,
+      "web_rate": 0.43172,
+      "phone_rate": 0.42981,
+      "in_dup_group_rows": 64,
+      "in_dup_group_pct": 0.1142,
+      "extra_duplicate_rows": 32,
+      "visit_rate": 0.150483,
+      "conversion_rate": 0.00933,
+      "rpu": 1.057677
+    }
+  ],
+  "distribution_2999": {
+    "segment": {
+      "No E-Mail": 2662,
+      "Mens E-Mail": 2607,
+      "Womens E-Mail": 2678
+    },
+    "segment_share_pct": {
+      "No E-Mail": 33.4969,
+      "Mens E-Mail": 32.8048,
+      "Womens E-Mail": 33.6983
+    },
+    "newbie": {
+      "0": 4022,
+      "1": 3925
+    },
+    "channel": {
+      "Web": 4018,
+      "Phone": 3929
+    },
+    "zip_display": {
+      "Suburban": 3619,
+      "Urban": 3145,
+      "Rural": 1183
+    },
+    "product_preference": {
+      "Mens Only": 3981,
+      "Womens Only": 3966
+    },
+    "history_segment": {
+      "1) $0 - $100": 7947
+    }
+  }
+}
